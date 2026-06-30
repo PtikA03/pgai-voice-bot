@@ -1,0 +1,64 @@
+{
+  "call_sid": "CAec1daa45025532764811680225c4da41",
+  "scenario": "query_location_directions",
+  "timestamp": "20260630_135327",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782852710.059145,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782852716.521708,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782852717.7852879,
+      "role": "assistant",
+      "text": "Oh, uh, hey, no, this is James Wilson. I'm just trying to figure out where you're located and if there's parking nearby."
+    },
+    {
+      "timestamp": 1782852741.341108,
+      "role": "user",
+      "text": "Our clinic is called Pivot Point Orthopedics. We're at 1234 Recovery Way, Suite 200, Austin. There's free patient parking in the surface lot right in front of the building. Let me know if you need anything else."
+    },
+    {
+      "timestamp": 1782852743.140455,
+      "role": "assistant",
+      "text": "Okay, got it. So you're at 1234 Recovery Way, Suite 200 in Austin, and there\u2019s free patient parking right in front of the building. Um, I\u2019m coming from downtown\u2014do you know the best way to get there or any landmarks I should watch for?"
+    },
+    {
+      "timestamp": 1782852768.040603,
+      "role": "user",
+      "text": "I can't give directions or landmark details, but you'll find us at 1234 Recovery Way, Suite 200, Austin. If you need more help, let me know."
+    },
+    {
+      "timestamp": 1782852770.913503,
+      "role": "assistant",
+      "text": "All right, I get it. So I\u2019ve got the address and I know there\u2019s free parking out front. Um, let me think\u2014is the parking lot usually pretty open, or does it fill up? I just want to be sure I\u2019ll find a spot easily when I get there."
+    },
+    {
+      "timestamp": 1782852793.884332,
+      "role": "assistant",
+      "text": "All right, that sounds good. I think I\u2019ve got what I need. Thanks for your help, I\u2019ll see you soon."
+    },
+    {
+      "timestamp": 1782852793.923614,
+      "role": "user",
+      "text": "I don't have real-time parking updates, but patients usually find parking available in the lot out front. If you have any other questions, just ask."
+    },
+    {
+      "timestamp": 1782852807.536618,
+      "role": "user",
+      "text": "You're welcome. We look forward to seeing you at Pivot Point Orthopaedics. Have a great day."
+    },
+    {
+      "timestamp": 1782852807.7421079,
+      "role": "assistant",
+      "text": "Thanks, you too. Bye now."
+    }
+  ],
+  "turn_count": 11
+}

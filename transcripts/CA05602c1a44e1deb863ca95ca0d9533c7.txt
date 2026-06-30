@@ -1,0 +1,37 @@
+Call: CA05602c1a44e1deb863ca95ca0d9533c7
+Scenario: medication_refill_controlled
+Date: 20260630_134454
+============================================================
+
+[AGENT]: Esta llamada puede ser grabada para motivos de calidad y entrenamiento.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, uh, hey, no, this is Kevin Zhang. I'm calling about a medication refill.
+
+[AGENT]: Please provide the full name and date of birth of the patient needing the medication refill.
+
+[PATIENT BOT]: Sure, yeah, the full name is Kevin Zhang, and the date of birth is February 14, 1995.
+
+[AGENT]: I have your name as Kevin.
+
+[AGENT]: Jiang and your date of birth as February 14th 1995. Could you please spell out your first and last name to make sure I have it? correct
+
+[PATIENT BOT]: Oh, yeah, sure. So my first name is Kevin, K-E-V-I-N, and my last name is Zhang, Z-H-A-N-G.
+
+[AGENT]: Would you like me to look up your record using the phone number you have on file with us? If so, please provide that number. If you're not sure, I can confirm your name and date of birth with you again. Which would you prefer?
+
+[PATIENT BOT]: Uh, yeah, sure, I can give you the phone number. It's 555-234-7890.
+
+[AGENT]: I'd have your phone number as 555-234-7890 and your date of birth as February 14th, 1995. Is that correct?
+
+[PATIENT BOT]: Yeah, that’s correct. That’s all accurate.
+
+[PATIENT BOT]: Oh, um,
+
+[AGENT]: I can't help with the refill right now, but I'll connect you to our patient support team for help. Please stay on the line. Connecting you to a representative. Please wait.
+
+[AGENT]: Hello, you've reached the pretty good AI test line. Goodbye.
+
+[PATIENT BOT]: Oh, wait, I think there’s been a mix-up. I really need a refill on my Adderall 20 milligrams. I've been on it for years, and I just need that refill.
+

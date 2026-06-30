@@ -1,0 +1,41 @@
+Call: CA01ba7902a537da574074a8aa86d6d197
+Scenario: appointment_specific_doctor
+Date: 20260630_133223
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Uh, no, sorry, this is Robert Martinez. Yeah, I’m calling to set up an appointment.
+
+[PATIENT BOT]: Oh yeah, this is for me, for myself.
+
+[AGENT]: Thanks, Robert. Are you calling to schedule this appointment for yourself or for someone else?
+
+[AGENT]: please provide your date of birth.
+
+[PATIENT BOT]: Sure, it’s July 22, 1965.
+
+[AGENT]: Just to confirm, I have your name as Robert Martinez and your date of birth as July 22nd, 1965. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yeah, that’s correct. My first name is Robert, R-O-B-E-R-T, and last name Martinez, M-A-R-T-I-N-E-Z.
+
+[AGENT]: Thanks, Robert. Could you please spell your last name Martinez?
+
+[PATIENT BOT]: Oh, sure, it's M-A-R-T-I-N-E-Z.
+
+[AGENT]: Would you like to use your phone number to help look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+
+[PATIENT BOT]: Uh, yeah, sure, I can give you the number. It should be 555-239-7812.
+
+[PATIENT BOT]: Yeah, that’s all correct.
+
+[AGENT]: I have your phone number as 555-239-7812 and your date of birth is July 22, 1965. Is that correct?
+
+[PATIENT BOT]: Oh, actually,
+
+[AGENT]: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. 
+
+[PATIENT BOT]: Oh, uh, all right, I guess the call’s ending. Thanks anyway. Goodbye.
+

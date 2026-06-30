@@ -1,0 +1,74 @@
+{
+  "call_sid": "CA38fda20cc8e23818200a732fc97cadf9",
+  "scenario": "appointment_simple",
+  "timestamp": "20260630_132258",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782850838.63955,
+      "role": "user",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "timestamp": 1782850842.654738,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics. Heard a pretty good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782850843.722044,
+      "role": "assistant",
+      "text": "Oh, hi! Yeah, this is Maria Chen speaking. I wanted to, um, book a new patient appointment, hopefully for next week in the morning."
+    },
+    {
+      "timestamp": 1782850856.713225,
+      "role": "user",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "timestamp": 1782850857.8213198,
+      "role": "assistant",
+      "text": "Sure, my date of birth is March 15, 1988."
+    },
+    {
+      "timestamp": 1782850875.255606,
+      "role": "user",
+      "text": "Thank you. Just to confirm, you'd like to schedule a new patient appointment since this is your first visit with us, correct?"
+    },
+    {
+      "timestamp": 1782850876.19009,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s right. This would be my first visit, and I\u2019m looking to schedule a new patient appointment."
+    },
+    {
+      "timestamp": 1782850897.274285,
+      "role": "user",
+      "text": "Do you have a specific provider you'd like to see, or are you open to any available provider?"
+    },
+    {
+      "timestamp": 1782850897.886414,
+      "role": "assistant",
+      "text": "I don\u2019t have a specific provider in mind, so I\u2019m open to any available provider. I just want to get that annual checkup done, preferably in the morning next week."
+    },
+    {
+      "timestamp": 1782850933.734988,
+      "role": "assistant",
+      "text": "Hmm, I was really hoping for a morning slot. Are there any morning appointments available, maybe earlier in the week?"
+    },
+    {
+      "timestamp": 1782850933.877056,
+      "role": "user",
+      "text": "I found openings next week with Doogie Hauser at Pivot Point Orthopedics. The earliest available slots are Thursday, July 9th at 1.30 p.m. or 3 p.m. Would you like to book one of these or would you prefer to hear about other dates?"
+    },
+    {
+      "timestamp": 1782850955.5607948,
+      "role": "user",
+      "text": "There aren't any morning openings earlier in the week. Would you like me to check for morning spots on Friday, July 10th, or Tuesday, July 14th instead?"
+    },
+    {
+      "timestamp": 1782850956.926815,
+      "role": "assistant",
+      "text": "Oh, okay, sure. Could you check for any morning slots on Friday, July 10th? That would be great."
+    }
+  ],
+  "turn_count": 13
+}

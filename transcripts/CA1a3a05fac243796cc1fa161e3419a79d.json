@@ -1,0 +1,89 @@
+{
+  "call_sid": "CA1a3a05fac243796cc1fa161e3419a79d",
+  "scenario": "appointment_cancel_only",
+  "timestamp": "20260630_133826",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782851791.142061,
+      "role": "user",
+      "text": "Esta llamada puede ser grabada para prop\u00f3sitos de calidad y entrenamiento."
+    },
+    {
+      "timestamp": 1782851798.028136,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782851798.1086621,
+      "role": "assistant",
+      "text": "Oh, uh, hey, no, this is David Thompson. I\u2019m calling to cancel an appointment I have coming up."
+    },
+    {
+      "timestamp": 1782851810.219093,
+      "role": "user",
+      "text": "Please provide the full name and date of birth of the patient you're calling about."
+    },
+    {
+      "timestamp": 1782851811.4819741,
+      "role": "assistant",
+      "text": "Sure thing, yeah, my full name is David Thompson, and my date of birth is May 30th, 1978."
+    },
+    {
+      "timestamp": 1782851832.501537,
+      "role": "user",
+      "text": "Just to confirm, I have your name as David Thompson, and your date of birth as May 30th, 1978. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782851833.810857,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. So my first name is David, D-A-V-I-D, and my last name is Thompson, T-H-O-M-P-S-O-N."
+    },
+    {
+      "timestamp": 1782851843.604631,
+      "role": "user",
+      "text": "Thank you. Could you please spell your last name, Thompson?"
+    },
+    {
+      "timestamp": 1782851844.3965352,
+      "role": "assistant",
+      "text": "Oh, sure, it's T-H-O-M-P-S-O-N."
+    },
+    {
+      "timestamp": 1782851849.5817459,
+      "role": "user",
+      "text": "Go ahead and spell your last name when you're ready."
+    },
+    {
+      "timestamp": 1782851850.28667,
+      "role": "assistant",
+      "text": "Alright, it's T-H-O-M-P-S-O-N."
+    },
+    {
+      "timestamp": 1782851865.535257,
+      "role": "user",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us."
+    },
+    {
+      "timestamp": 1782851868.8081212,
+      "role": "user",
+      "text": "If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782851869.082586,
+      "role": "assistant",
+      "text": "Oh, uh, sure, I can do that. The number I have on file should be 555-214-7890."
+    },
+    {
+      "timestamp": 1782851891.8628988,
+      "role": "assistant",
+      "text": "Yeah, that's right. Everything's correct."
+    },
+    {
+      "timestamp": 1782851892.6310568,
+      "role": "user",
+      "text": "I have your phone number as 555-214-7890 and your date of birth as May 30, 1978. Is that correct?"
+    }
+  ],
+  "turn_count": 16
+}

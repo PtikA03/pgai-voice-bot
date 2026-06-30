@@ -1,0 +1,84 @@
+{
+  "call_sid": "CAb26d9fc3793f188961e4b803c4b4c988",
+  "scenario": "appointment_reschedule",
+  "timestamp": "20260630_133528",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782851607.015459,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782851613.236238,
+      "role": "assistant",
+      "text": "Oh, uh, no, this is Jennifer Park. I'm actually calling to cancel my appointment and, um, reschedule it."
+    },
+    {
+      "timestamp": 1782851613.875167,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782851631.127417,
+      "role": "assistant",
+      "text": "Sure, my full name is Jennifer Park, and my date of birth is November 8, 1992."
+    },
+    {
+      "timestamp": 1782851631.878048,
+      "role": "user",
+      "text": "Please provide the full name and date of birth of the patient whose appointment you'd like to cancel and reschedule."
+    },
+    {
+      "timestamp": 1782851654.2640269,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Jennifer Park and your date of birth as November 8th, 1992. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782851655.5764449,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. My first name is Jennifer: J-E-N-N-I-F-E-R, and my last name is Park: P-A-R-K."
+    },
+    {
+      "timestamp": 1782851679.501575,
+      "role": "assistant",
+      "text": "Oh, um, sure, I can give you the number I have on file. It's 555-238-7190."
+    },
+    {
+      "timestamp": 1782851679.6120121,
+      "role": "user",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782851702.961188,
+      "role": "assistant",
+      "text": "Yes, that\u2019s correct."
+    },
+    {
+      "timestamp": 1782851703.885888,
+      "role": "user",
+      "text": "I have your phone number as 555-238-7190 and your date of birth as November 8th, 1992. Is that correct?"
+    },
+    {
+      "timestamp": 1782851722.309112,
+      "role": "assistant",
+      "text": "Oh, um,"
+    },
+    {
+      "timestamp": 1782851723.141278,
+      "role": "user",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. "
+    },
+    {
+      "timestamp": 1782851728.398838,
+      "role": "user",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "timestamp": 1782851728.6239,
+      "role": "assistant",
+      "text": "Oh, wait, I think there was a mix-up. I still need to cancel and reschedule my appointment. Could we go back and finish that?"
+    }
+  ],
+  "turn_count": 15
+}

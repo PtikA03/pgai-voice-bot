@@ -1,0 +1,129 @@
+{
+  "call_sid": "CAd6525a73a4edf5a7de1a90663a8b9b59",
+  "scenario": "edge_case_angry_patient",
+  "timestamp": "20260630_140409",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782853306.922633,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782853312.2266471,
+      "role": "user",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI my speaking with Maria"
+    },
+    {
+      "timestamp": 1782853312.541473,
+      "role": "assistant",
+      "text": "Uh, no, this isn\u2019t Maria. Listen, I\u2019ve been on hold for 20 minutes and I just need a simple refill!"
+    },
+    {
+      "timestamp": 1782853324.066019,
+      "role": "user",
+      "text": "I can help with your refill request."
+    },
+    {
+      "timestamp": 1782853328.100563,
+      "role": "user",
+      "text": "Are you calling on behalf of Maria or is this for someone else?"
+    },
+    {
+      "timestamp": 1782853329.0957491,
+      "role": "assistant",
+      "text": "This is for me, Frank Donovan. Look, I just need my Metformin 500 milligrams. Let\u2019s get this sorted, please."
+    },
+    {
+      "timestamp": 1782853340.9128041,
+      "role": "user",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "timestamp": 1782853341.038226,
+      "role": "assistant",
+      "text": "Alright, my date of birth is March 7, 1959."
+    },
+    {
+      "timestamp": 1782853345.803882,
+      "role": "user",
+      "text": "Go ahead with your date of birth."
+    },
+    {
+      "timestamp": 1782853346.598897,
+      "role": "assistant",
+      "text": "I just told you, it's March 7, 1959."
+    },
+    {
+      "timestamp": 1782853368.152653,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Frank Donovan and your date of birth as March 7th, 1959. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782853368.5240068,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. It\u2019s Frank Donovan. F-R-A-N-K, D-O-N-O-V-A-N."
+    },
+    {
+      "timestamp": 1782853375.370071,
+      "role": "user",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782853376.009855,
+      "role": "assistant",
+      "text": "Sure, it's Frank: F-R-A-N-K, and Donovan: D-O-N-O-V-A-N."
+    },
+    {
+      "timestamp": 1782853384.985095,
+      "role": "user",
+      "text": "Thank you. Could you please spell your last name fully, starting from the beginning?"
+    },
+    {
+      "timestamp": 1782853385.464,
+      "role": "assistant",
+      "text": "Alright, my last name is Donovan: D-O-N-O-V-A-N."
+    },
+    {
+      "timestamp": 1782853392.4058099,
+      "role": "assistant",
+      "text": "I\u2019ve spelled it out: D-O-N-O-V-A-N. That\u2019s my full last name."
+    },
+    {
+      "timestamp": 1782853392.8160079,
+      "role": "user",
+      "text": "Please continue spelling your last name."
+    },
+    {
+      "timestamp": 1782853416.2000809,
+      "role": "user",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "timestamp": 1782853418.237634,
+      "role": "assistant",
+      "text": "Let\u2019s go with the phone number. The number on file should be 555-234-7890."
+    },
+    {
+      "timestamp": 1782853424.263884,
+      "role": "user",
+      "text": "Please provide the phone number you have on file with us."
+    },
+    {
+      "timestamp": 1782853424.9153569,
+      "role": "assistant",
+      "text": "I just said it, it's 555-234-7890."
+    },
+    {
+      "timestamp": 1782853445.1384199,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. Now can we go ahead and get that refill done?"
+    },
+    {
+      "timestamp": 1782853445.49722,
+      "role": "user",
+      "text": "Alright, their phone number is 555-234-7890 and your date of birth is March 7th, 1959. Is that correct?"
+    }
+  ],
+  "turn_count": 24
+}

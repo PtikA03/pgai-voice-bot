@@ -1,0 +1,45 @@
+Call: CAb733e852576b22b52916cab1f5f6be65
+Scenario: edge_case_weekend_appointment
+Date: 20260630_135647
+============================================================
+
+[AGENT]: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, uh, hi, no, this is Patricia Brown. I'm calling to schedule an appointment—um, for my annual physical, actually.
+
+[PATIENT BOT]: Sure, yeah, it’s for myself, for me.
+
+[AGENT]: Thanks for letting me know Patricia. Are you calling to schedule this appointment for yourself or for someone else?
+
+[AGENT]: Please provide your data first.
+
+[PATIENT BOT]: Right, my date of birth is August 25, 1968.
+
+[AGENT]: Go ahead and tell me your date of birth.
+
+[PATIENT BOT]: Oh, sure, it's August 25, 1968.
+
+[AGENT]: Could you please give me your full date of birth, including the month and day?
+
+[PATIENT BOT]: Oh, sorry about that—yeah, it’s August 25, 1968.
+
+[AGENT]: Just to confirm, I have your name as Patricia Brown and your date of birth as August 25th, 1968. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yes, that’s right. My first name is Patricia, P-A-T-R-I-C-I-A, and the last name is Brown, B-R-O-W-N.
+
+[AGENT]: Would you like to use your phone number to look up your record? If so, please tell me the phone number you have on file with us. If you're not sure, just let me know.
+
+[PATIENT BOT]: Oh, um, sure. I think the number on file should be 555-321-7890.
+
+[AGENT]: I have your phone number as 555-321-7890 and your date of birth as August 25th, 1968. Is that correct?
+
+[PATIENT BOT]: Yes, that’s correct. That’s my info.
+
+[PATIENT BOT]: Oh, actually, before that, I really wanted to
+
+[AGENT]: Hello. You've reached the Pretty Good AI test line. Goodbye.
+
+[PATIENT BOT]: Oh, wait—I still need to schedule my appointment. Let me go ahead and say, I’m really hoping to book for Sunday at 10 a.m. Are you able to help me with that?
+

@@ -1,0 +1,37 @@
+Call: CA1a3a05fac243796cc1fa161e3419a79d
+Scenario: appointment_cancel_only
+Date: 20260630_133826
+============================================================
+
+[AGENT]: Esta llamada puede ser grabada para propósitos de calidad y entrenamiento.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, uh, hey, no, this is David Thompson. I’m calling to cancel an appointment I have coming up.
+
+[AGENT]: Please provide the full name and date of birth of the patient you're calling about.
+
+[PATIENT BOT]: Sure thing, yeah, my full name is David Thompson, and my date of birth is May 30th, 1978.
+
+[AGENT]: Just to confirm, I have your name as David Thompson, and your date of birth as May 30th, 1978. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yeah, that’s correct. So my first name is David, D-A-V-I-D, and my last name is Thompson, T-H-O-M-P-S-O-N.
+
+[AGENT]: Thank you. Could you please spell your last name, Thompson?
+
+[PATIENT BOT]: Oh, sure, it's T-H-O-M-P-S-O-N.
+
+[AGENT]: Go ahead and spell your last name when you're ready.
+
+[PATIENT BOT]: Alright, it's T-H-O-M-P-S-O-N.
+
+[AGENT]: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us.
+
+[AGENT]: If you're not sure, just let me know.
+
+[PATIENT BOT]: Oh, uh, sure, I can do that. The number I have on file should be 555-214-7890.
+
+[PATIENT BOT]: Yeah, that's right. Everything's correct.
+
+[AGENT]: I have your phone number as 555-214-7890 and your date of birth as May 30, 1978. Is that correct?
+

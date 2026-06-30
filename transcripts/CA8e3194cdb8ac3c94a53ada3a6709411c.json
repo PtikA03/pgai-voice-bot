@@ -1,0 +1,139 @@
+{
+  "call_sid": "CA8e3194cdb8ac3c94a53ada3a6709411c",
+  "scenario": "edge_case_multiple_requests",
+  "timestamp": "20260630_140752",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782853510.2870631,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782853517.047463,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782853518.127499,
+      "role": "assistant",
+      "text": "Oh, hi, actually, no, this is Sarah Kim. I\u2019m calling to make an appointment for next week, and I also need a prescription refill. Could you help me out with that?"
+    },
+    {
+      "timestamp": 1782853532.958962,
+      "role": "user",
+      "text": "Please provide the full name and date of birth of the patient you're calling about."
+    },
+    {
+      "timestamp": 1782853534.2391949,
+      "role": "assistant",
+      "text": "Sure, the full name is Sarah Kim, and the date of birth is October 20, 1987."
+    },
+    {
+      "timestamp": 1782853556.717524,
+      "role": "user",
+      "text": "Just to confirm, I have the name as Sarah Kim and the date of birth as October 20th, 1987. Is that correct? If so, could you please spell out your first and last name for me?"
+    },
+    {
+      "timestamp": 1782853557.099509,
+      "role": "assistant",
+      "text": "Yes, that\u2019s correct. My first name is spelled S-A-R-A-H, and my last name is K-I-M."
+    },
+    {
+      "timestamp": 1782853562.603433,
+      "role": "user",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782853563.376169,
+      "role": "assistant",
+      "text": "Of course, my first name: S-A-R-A-H, and my last name: K-I-M."
+    },
+    {
+      "timestamp": 1782853569.011619,
+      "role": "user",
+      "text": "Thank you. Could you please spell your first name as well?"
+    },
+    {
+      "timestamp": 1782853570.056232,
+      "role": "assistant",
+      "text": "Oh, sorry about that, sure. My first name is spelled S-A-R-A-H."
+    },
+    {
+      "timestamp": 1782853577.970674,
+      "role": "assistant",
+      "text": "Ah, sure thing. My first name is spelled S-A-R"
+    },
+    {
+      "timestamp": 1782853578.6785579,
+      "role": "user",
+      "text": "No problem. Could you please spell your first name for me?"
+    },
+    {
+      "timestamp": 1782853581.452086,
+      "role": "user",
+      "text": "Go ahead and spell your first name, please."
+    },
+    {
+      "timestamp": 1782853581.586477,
+      "role": "assistant",
+      "text": "Apologies for the confusion. My first name is spelled S-A-R-A-H."
+    },
+    {
+      "timestamp": 1782853600.21532,
+      "role": "user",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782853601.342366,
+      "role": "assistant",
+      "text": "I'm not exactly sure which number you have on file, but I can give you my current phone number. It\u2019s 555-276-8934."
+    },
+    {
+      "timestamp": 1782853623.42313,
+      "role": "assistant",
+      "text": "Sure, no problem. My first name is spelled S-A-R-A-H, and my last name is K-I-M."
+    },
+    {
+      "timestamp": 1782853623.883698,
+      "role": "user",
+      "text": "Thank you. Just to confirm, I have your name as Sarah Kim and your date of birth is October 20th, 1987. Could you please spell your first and last name one more time for me?"
+    },
+    {
+      "timestamp": 1782853640.2606819,
+      "role": "user",
+      "text": "I have your phone number as 555-276-8934."
+    },
+    {
+      "timestamp": 1782853644.480132,
+      "role": "assistant",
+      "text": "Yes, that\u2019s correct. That\u2019s my date of birth and my phone number."
+    },
+    {
+      "timestamp": 1782853649.631902,
+      "role": "user",
+      "text": "And your date of birth is October 20th, 1987. Is that correct?"
+    },
+    {
+      "timestamp": 1782853666.313347,
+      "role": "assistant",
+      "text": "Oh, actually,"
+    },
+    {
+      "timestamp": 1782853666.813344,
+      "role": "user",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. Please wait."
+    },
+    {
+      "timestamp": 1782853672.011086,
+      "role": "user",
+      "text": "Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "timestamp": 1782853672.650648,
+      "role": "assistant",
+      "text": "Oh, wait, I still needed help with my appointment, the prescription refill, and checking on my insurance. Could we continue with that, please?"
+    }
+  ],
+  "turn_count": 26
+}

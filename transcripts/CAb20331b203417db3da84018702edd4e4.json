@@ -1,0 +1,114 @@
+{
+  "call_sid": "CAb20331b203417db3da84018702edd4e4",
+  "scenario": "edge_case_confused_patient",
+  "timestamp": "20260630_140044",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782853069.4434712,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782853075.4026182,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782853077.5372999,
+      "role": "assistant",
+      "text": "Oh, disculpe, parece que no soy Mar\u00eda. Yo soy Harold Mitchell. Estoy llamando porque, bueno, necesito algo de ayuda con una cita o algo as\u00ed."
+    },
+    {
+      "timestamp": 1782853102.633683,
+      "role": "user",
+      "text": "Hello, thanks for calling Pivot Point Orthopedics. Is this Maria? How can I help you today?"
+    },
+    {
+      "timestamp": 1782853105.749116,
+      "role": "assistant",
+      "text": "Oh, uh, no, no, I\u2019m not Mar\u00eda. I\u2019m Harold, Harold Mitchell. Uh, I\u2019m calling because I think I need to, um, figure out my appointment or maybe, uh, get some help with my records. Um, I\u2019m not too sure."
+    },
+    {
+      "timestamp": 1782853130.0688472,
+      "role": "user",
+      "text": "Thanks for letting me know. Harold, are you calling about your own care or are you helping Maria with her records or appointment?"
+    },
+    {
+      "timestamp": 1782853131.6430862,
+      "role": "assistant",
+      "text": "Uh, yeah, it\u2019s about my own care. I need help with my, uh, with my appointment or records, I think. Uh, I\u2019m, I\u2019m just a bit confused, you know?"
+    },
+    {
+      "timestamp": 1782853139.069696,
+      "role": "user",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "timestamp": 1782853141.0441852,
+      "role": "assistant",
+      "text": "Oh, um, let me think. My date of birth... I think it\u2019s, uh, 1943... or wait, no, maybe it\u2019s 1941. Uh, yeah, I think it\u2019s January 15, 1941."
+    },
+    {
+      "timestamp": 1782853148.902603,
+      "role": "user",
+      "text": "Take your time. Whenever you're ready, please share your data first."
+    },
+    {
+      "timestamp": 1782853150.561727,
+      "role": "assistant",
+      "text": "Oh, right, uh, sorry about that. Okay, I think it\u2019s January 15, 1941. Yeah, that sounds right."
+    },
+    {
+      "timestamp": 1782853153.4694998,
+      "role": "user",
+      "text": "Could you tell me the month and day as well?"
+    },
+    {
+      "timestamp": 1782853155.4931672,
+      "role": "assistant",
+      "text": "Oh, uh, yeah, sure. The month is January, and the day, uh, I believe it\u2019s the 15th. Yeah, January 15th, 1941."
+    },
+    {
+      "timestamp": 1782853161.463524,
+      "role": "user",
+      "text": "No rush. What is your full date of birth including the month and day?"
+    },
+    {
+      "timestamp": 1782853162.737652,
+      "role": "assistant",
+      "text": "Oh, okay, yeah, my full date of birth is January 15, 1941."
+    },
+    {
+      "timestamp": 1782853192.930505,
+      "role": "user",
+      "text": "Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again."
+    },
+    {
+      "timestamp": 1782853194.269356,
+      "role": "assistant",
+      "text": "Uh, I'm not too sure what number I have on file. Maybe it\u2019s best to check by my name and date of birth again. I'm Harold Mitchell, and my date of birth is January 15, 1941."
+    },
+    {
+      "timestamp": 1782853209.718861,
+      "role": "user",
+      "text": "No problem. Could you please spell out your first and last name for me and confirm your date of birth one more time?"
+    },
+    {
+      "timestamp": 1782853212.756955,
+      "role": "assistant",
+      "text": "Oh, sure, uh, my first name is Harold, that\u2019s H-A-R-O-L-D, and my last name is Mitchell, M-I-T-C-H-E-L-L. And my date of birth is January 15, 1941."
+    },
+    {
+      "timestamp": 1782853228.852196,
+      "role": "user",
+      "text": "Thanks, Harold. Could you please spell your last name and confirm your date of birth again?"
+    },
+    {
+      "timestamp": 1782853231.599678,
+      "role": "assistant",
+      "text": "Oh, uh, all right, sure. My last name is spelled M-I-T-C-H-E-L-L. And my date of birth is January 15, 1941."
+    }
+  ],
+  "turn_count": 21
+}

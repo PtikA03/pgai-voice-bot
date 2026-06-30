@@ -1,0 +1,53 @@
+Call: CAd6525a73a4edf5a7de1a90663a8b9b59
+Scenario: edge_case_angry_patient
+Date: 20260630_140409
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[AGENT]: Thanks for calling pivot point orthopedics part of pretty good AI my speaking with Maria
+
+[PATIENT BOT]: Uh, no, this isn’t Maria. Listen, I’ve been on hold for 20 minutes and I just need a simple refill!
+
+[AGENT]: I can help with your refill request.
+
+[AGENT]: Are you calling on behalf of Maria or is this for someone else?
+
+[PATIENT BOT]: This is for me, Frank Donovan. Look, I just need my Metformin 500 milligrams. Let’s get this sorted, please.
+
+[AGENT]: Please provide your date of birth.
+
+[PATIENT BOT]: Alright, my date of birth is March 7, 1959.
+
+[AGENT]: Go ahead with your date of birth.
+
+[PATIENT BOT]: I just told you, it's March 7, 1959.
+
+[AGENT]: Just to confirm, I have your name as Frank Donovan and your date of birth as March 7th, 1959. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yeah, that’s correct. It’s Frank Donovan. F-R-A-N-K, D-O-N-O-V-A-N.
+
+[AGENT]: Could you please spell your first and last name for me?
+
+[PATIENT BOT]: Sure, it's Frank: F-R-A-N-K, and Donovan: D-O-N-O-V-A-N.
+
+[AGENT]: Thank you. Could you please spell your last name fully, starting from the beginning?
+
+[PATIENT BOT]: Alright, my last name is Donovan: D-O-N-O-V-A-N.
+
+[PATIENT BOT]: I’ve spelled it out: D-O-N-O-V-A-N. That’s my full last name.
+
+[AGENT]: Please continue spelling your last name.
+
+[AGENT]: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?
+
+[PATIENT BOT]: Let’s go with the phone number. The number on file should be 555-234-7890.
+
+[AGENT]: Please provide the phone number you have on file with us.
+
+[PATIENT BOT]: I just said it, it's 555-234-7890.
+
+[PATIENT BOT]: Yeah, that’s correct. Now can we go ahead and get that refill done?
+
+[AGENT]: Alright, their phone number is 555-234-7890 and your date of birth is March 7th, 1959. Is that correct?
+

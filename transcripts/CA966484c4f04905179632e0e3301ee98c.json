@@ -1,0 +1,74 @@
+{
+  "call_sid": "CA966484c4f04905179632e0e3301ee98c",
+  "scenario": "query_office_hours",
+  "timestamp": "20260630_134752",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782852358.456604,
+      "role": "user",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento."
+    },
+    {
+      "timestamp": 1782852365.69535,
+      "role": "user",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782852365.7656262,
+      "role": "assistant",
+      "text": "Oh, um, no, this is Lisa Nguyen. I\u2019m calling to ask about your weekend hours."
+    },
+    {
+      "timestamp": 1782852378.522602,
+      "role": "assistant",
+      "text": "Sure, the full name is Lisa Nguyen, and the date of birth is June 19, 1983."
+    },
+    {
+      "timestamp": 1782852379.1969879,
+      "role": "user",
+      "text": "Please provide the full name and date of birth of the patient you're calling about."
+    },
+    {
+      "timestamp": 1782852402.2776792,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Lisa Nguyen and your date of birth as June 19th, 1983. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782852403.7042181,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. So, my first name is spelled L-I-S-A, and my last name is N-G-U-Y-E-N."
+    },
+    {
+      "timestamp": 1782852425.276145,
+      "role": "user",
+      "text": "Would you like to use a phone number to help look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782852426.7104168,
+      "role": "assistant",
+      "text": "Oh, um, I\u2019m not exactly sure which number\u2019s on file. Maybe we can try looking it up another way?"
+    },
+    {
+      "timestamp": 1782852441.702604,
+      "role": "user",
+      "text": "No problem. Could you please confirm your first and last name by spelling them out again, along with your date of birth?"
+    },
+    {
+      "timestamp": 1782852443.126683,
+      "role": "assistant",
+      "text": "Sure, no problem. It\u2019s Lisa, L-I-S-A, and Nguyen, N-G-U-Y-E-N. Date of birth is June 19, 1983."
+    },
+    {
+      "timestamp": 1782852468.078366,
+      "role": "assistant",
+      "text": "Oh, actually, I just really wanted to know if you\u2019re open on weekends and what the hours are. Could you help me with that?"
+    },
+    {
+      "timestamp": 1782852468.578822,
+      "role": "user",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?"
+    }
+  ],
+  "turn_count": 13
+}

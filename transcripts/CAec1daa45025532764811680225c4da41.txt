@@ -1,0 +1,27 @@
+Call: CAec1daa45025532764811680225c4da41
+Scenario: query_location_directions
+Date: 20260630_135327
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, uh, hey, no, this is James Wilson. I'm just trying to figure out where you're located and if there's parking nearby.
+
+[AGENT]: Our clinic is called Pivot Point Orthopedics. We're at 1234 Recovery Way, Suite 200, Austin. There's free patient parking in the surface lot right in front of the building. Let me know if you need anything else.
+
+[PATIENT BOT]: Okay, got it. So you're at 1234 Recovery Way, Suite 200 in Austin, and there’s free patient parking right in front of the building. Um, I’m coming from downtown—do you know the best way to get there or any landmarks I should watch for?
+
+[AGENT]: I can't give directions or landmark details, but you'll find us at 1234 Recovery Way, Suite 200, Austin. If you need more help, let me know.
+
+[PATIENT BOT]: All right, I get it. So I’ve got the address and I know there’s free parking out front. Um, let me think—is the parking lot usually pretty open, or does it fill up? I just want to be sure I’ll find a spot easily when I get there.
+
+[PATIENT BOT]: All right, that sounds good. I think I’ve got what I need. Thanks for your help, I’ll see you soon.
+
+[AGENT]: I don't have real-time parking updates, but patients usually find parking available in the lot out front. If you have any other questions, just ask.
+
+[AGENT]: You're welcome. We look forward to seeing you at Pivot Point Orthopaedics. Have a great day.
+
+[PATIENT BOT]: Thanks, you too. Bye now.
+

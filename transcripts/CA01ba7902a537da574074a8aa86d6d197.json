@@ -1,0 +1,99 @@
+{
+  "call_sid": "CA01ba7902a537da574074a8aa86d6d197",
+  "scenario": "appointment_specific_doctor",
+  "timestamp": "20260630_133223",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782851414.971513,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782851420.832469,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782851421.893127,
+      "role": "assistant",
+      "text": "Uh, no, sorry, this is Robert Martinez. Yeah, I\u2019m calling to set up an appointment."
+    },
+    {
+      "timestamp": 1782851435.930318,
+      "role": "assistant",
+      "text": "Oh yeah, this is for me, for myself."
+    },
+    {
+      "timestamp": 1782851437.231908,
+      "role": "user",
+      "text": "Thanks, Robert. Are you calling to schedule this appointment for yourself or for someone else?"
+    },
+    {
+      "timestamp": 1782851444.095763,
+      "role": "user",
+      "text": "please provide your date of birth."
+    },
+    {
+      "timestamp": 1782851444.9613461,
+      "role": "assistant",
+      "text": "Sure, it\u2019s July 22, 1965."
+    },
+    {
+      "timestamp": 1782851464.361967,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Robert Martinez and your date of birth as July 22nd, 1965. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782851466.360717,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s correct. My first name is Robert, R-O-B-E-R-T, and last name Martinez, M-A-R-T-I-N-E-Z."
+    },
+    {
+      "timestamp": 1782851474.0536609,
+      "role": "user",
+      "text": "Thanks, Robert. Could you please spell your last name Martinez?"
+    },
+    {
+      "timestamp": 1782851474.8703868,
+      "role": "assistant",
+      "text": "Oh, sure, it's M-A-R-T-I-N-E-Z."
+    },
+    {
+      "timestamp": 1782851494.302974,
+      "role": "user",
+      "text": "Would you like to use your phone number to help look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782851495.088543,
+      "role": "assistant",
+      "text": "Uh, yeah, sure, I can give you the number. It should be 555-239-7812."
+    },
+    {
+      "timestamp": 1782851517.165178,
+      "role": "assistant",
+      "text": "Yeah, that\u2019s all correct."
+    },
+    {
+      "timestamp": 1782851518.095103,
+      "role": "user",
+      "text": "I have your phone number as 555-239-7812 and your date of birth is July 22, 1965. Is that correct?"
+    },
+    {
+      "timestamp": 1782851537.580959,
+      "role": "assistant",
+      "text": "Oh, actually,"
+    },
+    {
+      "timestamp": 1782851538.090069,
+      "role": "user",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. "
+    },
+    {
+      "timestamp": 1782851543.431943,
+      "role": "assistant",
+      "text": "Oh, uh, all right, I guess the call\u2019s ending. Thanks anyway. Goodbye."
+    }
+  ],
+  "turn_count": 18
+}

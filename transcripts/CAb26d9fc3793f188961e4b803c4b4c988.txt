@@ -1,0 +1,35 @@
+Call: CAb26d9fc3793f188961e4b803c4b4c988
+Scenario: appointment_reschedule
+Date: 20260630_133528
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[PATIENT BOT]: Oh, uh, no, this is Jennifer Park. I'm actually calling to cancel my appointment and, um, reschedule it.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Sure, my full name is Jennifer Park, and my date of birth is November 8, 1992.
+
+[AGENT]: Please provide the full name and date of birth of the patient whose appointment you'd like to cancel and reschedule.
+
+[AGENT]: Just to confirm, I have your name as Jennifer Park and your date of birth as November 8th, 1992. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yeah, that’s correct. My first name is Jennifer: J-E-N-N-I-F-E-R, and my last name is Park: P-A-R-K.
+
+[PATIENT BOT]: Oh, um, sure, I can give you the number I have on file. It's 555-238-7190.
+
+[AGENT]: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+
+[PATIENT BOT]: Yes, that’s correct.
+
+[AGENT]: I have your phone number as 555-238-7190 and your date of birth as November 8th, 1992. Is that correct?
+
+[PATIENT BOT]: Oh, um,
+
+[AGENT]: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. 
+
+[AGENT]: Hello, you've reached the Pretty Good AI test line. Goodbye.
+
+[PATIENT BOT]: Oh, wait, I think there was a mix-up. I still need to cancel and reschedule my appointment. Could we go back and finish that?
+

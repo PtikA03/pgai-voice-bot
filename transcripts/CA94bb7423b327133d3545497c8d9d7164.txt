@@ -1,0 +1,35 @@
+Call: CA94bb7423b327133d3545497c8d9d7164
+Scenario: medication_refill_simple
+Date: 20260630_134151
+============================================================
+
+[AGENT]: Esta llamada puede ser grabada para motivos de calidad y entrenamiento.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, um, hi there. No, this is Susan Walker. I'm calling about a medication refill.
+
+[AGENT]: Please provide the full name and date of birth of the patient needing the medication refill.
+
+[PATIENT BOT]: Sure, my name is Susan Walker, and my date of birth is September 12, 1955.
+
+[AGENT]: Just to confirm, I have your name as Susan Walker and your date of birth as September 12th, 1955. Is that correct? If so, could you please spell your first and last name for me?
+
+[PATIENT BOT]: Yes, that's correct. My first name is Susan, S-U-S-A-N, and my last name is Walker, W-A-L-K-E-R.
+
+[AGENT]: Could you please spell your first and last name for me?
+
+[PATIENT BOT]: Oh, sure, it's Susan: S-U-S-A-N, and Walker: W-A-L-K-E-R.
+
+[AGENT]: Would you like to use a phone number to look up your record? If so, please provide the phone number you have on file with us. If you're not sure, just let me know.
+
+[PATIENT BOT]: Oh, um, yeah, I can give you the phone number. It's 425-555-2198.
+
+[PATIENT BOT]: Yes, that's correct.
+
+[AGENT]: I have your phone number as 425-555-2198 and your date of birth as September 12, 1955. Is that correct?
+
+[AGENT]: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?
+
+[PATIENT BOT]: Oh, actually, I'm just trying to get a refill for my Lisinopril 10 milligram. I’d really appreciate if we could handle that right now, if possible.
+

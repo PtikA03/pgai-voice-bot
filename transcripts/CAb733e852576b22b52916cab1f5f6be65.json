@@ -1,0 +1,109 @@
+{
+  "call_sid": "CAb733e852576b22b52916cab1f5f6be65",
+  "scenario": "edge_case_weekend_appointment",
+  "timestamp": "20260630_135647",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782852869.799658,
+      "role": "user",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Espa\u00f1ol, oprima el 2."
+    },
+    {
+      "timestamp": 1782852876.2795231,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782852876.7868779,
+      "role": "assistant",
+      "text": "Oh, uh, hi, no, this is Patricia Brown. I'm calling to schedule an appointment\u2014um, for my annual physical, actually."
+    },
+    {
+      "timestamp": 1782852892.993273,
+      "role": "assistant",
+      "text": "Sure, yeah, it\u2019s for myself, for me."
+    },
+    {
+      "timestamp": 1782852893.992907,
+      "role": "user",
+      "text": "Thanks for letting me know Patricia. Are you calling to schedule this appointment for yourself or for someone else?"
+    },
+    {
+      "timestamp": 1782852902.1413078,
+      "role": "user",
+      "text": "Please provide your data first."
+    },
+    {
+      "timestamp": 1782852902.3191738,
+      "role": "assistant",
+      "text": "Right, my date of birth is August 25, 1968."
+    },
+    {
+      "timestamp": 1782852906.765999,
+      "role": "user",
+      "text": "Go ahead and tell me your date of birth."
+    },
+    {
+      "timestamp": 1782852908.417758,
+      "role": "assistant",
+      "text": "Oh, sure, it's August 25, 1968."
+    },
+    {
+      "timestamp": 1782852912.988491,
+      "role": "user",
+      "text": "Could you please give me your full date of birth, including the month and day?"
+    },
+    {
+      "timestamp": 1782852913.996,
+      "role": "assistant",
+      "text": "Oh, sorry about that\u2014yeah, it\u2019s August 25, 1968."
+    },
+    {
+      "timestamp": 1782852935.80619,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Patricia Brown and your date of birth as August 25th, 1968. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782852936.156492,
+      "role": "assistant",
+      "text": "Yes, that\u2019s right. My first name is Patricia, P-A-T-R-I-C-I-A, and the last name is Brown, B-R-O-W-N."
+    },
+    {
+      "timestamp": 1782852957.922532,
+      "role": "user",
+      "text": "Would you like to use your phone number to look up your record? If so, please tell me the phone number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782852957.964802,
+      "role": "assistant",
+      "text": "Oh, um, sure. I think the number on file should be 555-321-7890."
+    },
+    {
+      "timestamp": 1782852980.463238,
+      "role": "user",
+      "text": "I have your phone number as 555-321-7890 and your date of birth as August 25th, 1968. Is that correct?"
+    },
+    {
+      "timestamp": 1782852981.527752,
+      "role": "assistant",
+      "text": "Yes, that\u2019s correct. That\u2019s my info."
+    },
+    {
+      "timestamp": 1782853000.125313,
+      "role": "assistant",
+      "text": "Oh, actually, before that, I really wanted to"
+    },
+    {
+      "timestamp": 1782853005.71803,
+      "role": "user",
+      "text": "Hello. You've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "timestamp": 1782853006.885767,
+      "role": "assistant",
+      "text": "Oh, wait\u2014I still need to schedule my appointment. Let me go ahead and say, I\u2019m really hoping to book for Sunday at 10 a.m. Are you able to help me with that?"
+    }
+  ],
+  "turn_count": 20
+}

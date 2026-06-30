@@ -1,0 +1,5 @@
+Call: CA3c96ebf915206b2f81acf3d14339997a
+Scenario: edge_case_weekend_appointment
+Date: 20260629_171315
+============================================================
+

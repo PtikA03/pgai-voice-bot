@@ -1,0 +1,47 @@
+Call: CAb20331b203417db3da84018702edd4e4
+Scenario: edge_case_confused_patient
+Date: 20260630_140044
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, disculpe, parece que no soy María. Yo soy Harold Mitchell. Estoy llamando porque, bueno, necesito algo de ayuda con una cita o algo así.
+
+[AGENT]: Hello, thanks for calling Pivot Point Orthopedics. Is this Maria? How can I help you today?
+
+[PATIENT BOT]: Oh, uh, no, no, I’m not María. I’m Harold, Harold Mitchell. Uh, I’m calling because I think I need to, um, figure out my appointment or maybe, uh, get some help with my records. Um, I’m not too sure.
+
+[AGENT]: Thanks for letting me know. Harold, are you calling about your own care or are you helping Maria with her records or appointment?
+
+[PATIENT BOT]: Uh, yeah, it’s about my own care. I need help with my, uh, with my appointment or records, I think. Uh, I’m, I’m just a bit confused, you know?
+
+[AGENT]: Please provide your date of birth.
+
+[PATIENT BOT]: Oh, um, let me think. My date of birth... I think it’s, uh, 1943... or wait, no, maybe it’s 1941. Uh, yeah, I think it’s January 15, 1941.
+
+[AGENT]: Take your time. Whenever you're ready, please share your data first.
+
+[PATIENT BOT]: Oh, right, uh, sorry about that. Okay, I think it’s January 15, 1941. Yeah, that sounds right.
+
+[AGENT]: Could you tell me the month and day as well?
+
+[PATIENT BOT]: Oh, uh, yeah, sure. The month is January, and the day, uh, I believe it’s the 15th. Yeah, January 15th, 1941.
+
+[AGENT]: No rush. What is your full date of birth including the month and day?
+
+[PATIENT BOT]: Oh, okay, yeah, my full date of birth is January 15, 1941.
+
+[AGENT]: Would you like me to look up your record using your phone number? If so, please tell me the number you have on file with us. If you're not sure, I can confirm your name and date of birth again.
+
+[PATIENT BOT]: Uh, I'm not too sure what number I have on file. Maybe it’s best to check by my name and date of birth again. I'm Harold Mitchell, and my date of birth is January 15, 1941.
+
+[AGENT]: No problem. Could you please spell out your first and last name for me and confirm your date of birth one more time?
+
+[PATIENT BOT]: Oh, sure, uh, my first name is Harold, that’s H-A-R-O-L-D, and my last name is Mitchell, M-I-T-C-H-E-L-L. And my date of birth is January 15, 1941.
+
+[AGENT]: Thanks, Harold. Could you please spell your last name and confirm your date of birth again?
+
+[PATIENT BOT]: Oh, uh, all right, sure. My last name is spelled M-I-T-C-H-E-L-L. And my date of birth is January 15, 1941.
+

@@ -1,0 +1,74 @@
+{
+  "call_sid": "CA9591f0b12672a4695c0bc71cc7e85cd3",
+  "scenario": "appointment_simple",
+  "timestamp": "20260630_132913",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782851209.921925,
+      "role": "user",
+      "text": "This call may be recorded for quality and training purposes."
+    },
+    {
+      "timestamp": 1782851216.6835032,
+      "role": "user",
+      "text": "Thanks for calling pivot point orthopedics part of pretty good AI am I speaking with Maria"
+    },
+    {
+      "timestamp": 1782851217.654763,
+      "role": "assistant",
+      "text": "Oh, hi, yes, this is Maria. I'm calling to set up a new patient appointment for next week."
+    },
+    {
+      "timestamp": 1782851224.937061,
+      "role": "user",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "timestamp": 1782851225.358091,
+      "role": "assistant",
+      "text": "Sure, my date of birth is March 15, 1988."
+    },
+    {
+      "timestamp": 1782851239.041871,
+      "role": "user",
+      "text": "Thanks, Maria. The birthday doesn't match our records, but for demo purposes, I'll accept it. How can I help you today?"
+    },
+    {
+      "timestamp": 1782851241.415929,
+      "role": "assistant",
+      "text": "Um, yeah, so I\u2019m looking to get an appointment for an annual checkup. I\u2019m a new patient, and I\u2019d really prefer something in the morning next week if possible."
+    },
+    {
+      "timestamp": 1782851260.5359292,
+      "role": "user",
+      "text": "Thanks for sharing that. Just to confirm, you'd like to schedule a new patient consultation for an annual checkup. Is that correct?"
+    },
+    {
+      "timestamp": 1782851261.786967,
+      "role": "assistant",
+      "text": "Yeah, that's right. I\u2019m hoping to get that set up. Are there any morning slots open next week?"
+    },
+    {
+      "timestamp": 1782851299.917842,
+      "role": "user",
+      "text": "I found two openings next week with Dr. Dudi Hauser on Thursday, July 9th, but both are in the afternoon, one at 1.30 p.m. and another at 3 p.m. Would you like to book one of those or should I check for morning slots on a different day?"
+    },
+    {
+      "timestamp": 1782851301.5600839,
+      "role": "assistant",
+      "text": "Oh, hmm, I was really hoping for a morning slot. Could you maybe check for morning availability on another day next week?"
+    },
+    {
+      "timestamp": 1782851321.5033312,
+      "role": "user",
+      "text": "There's a morning slot available with Dr. Aberker on Friday, July 10th at 9.45 a.m. Would you like to book that appointment?"
+    },
+    {
+      "timestamp": 1782851322.4561841,
+      "role": "assistant",
+      "text": "Yeah, that sounds good. Let\u2019s go ahead and book that appointment for Friday, July 10th, at 9:45 a.m."
+    }
+  ],
+  "turn_count": 13
+}

@@ -1,0 +1,84 @@
+{
+  "call_sid": "CA94bb7423b327133d3545497c8d9d7164",
+  "scenario": "medication_refill_simple",
+  "timestamp": "20260630_134151",
+  "duration_seconds": "0",
+  "events": [
+    {
+      "timestamp": 1782851967.294121,
+      "role": "user",
+      "text": "Esta llamada puede ser grabada para motivos de calidad y entrenamiento."
+    },
+    {
+      "timestamp": 1782851974.5724952,
+      "role": "user",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?"
+    },
+    {
+      "timestamp": 1782851974.7577522,
+      "role": "assistant",
+      "text": "Oh, um, hi there. No, this is Susan Walker. I'm calling about a medication refill."
+    },
+    {
+      "timestamp": 1782851989.783926,
+      "role": "user",
+      "text": "Please provide the full name and date of birth of the patient needing the medication refill."
+    },
+    {
+      "timestamp": 1782851990.258385,
+      "role": "assistant",
+      "text": "Sure, my name is Susan Walker, and my date of birth is September 12, 1955."
+    },
+    {
+      "timestamp": 1782852013.148882,
+      "role": "user",
+      "text": "Just to confirm, I have your name as Susan Walker and your date of birth as September 12th, 1955. Is that correct? If so, could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782852013.634475,
+      "role": "assistant",
+      "text": "Yes, that's correct. My first name is Susan, S-U-S-A-N, and my last name is Walker, W-A-L-K-E-R."
+    },
+    {
+      "timestamp": 1782852025.100375,
+      "role": "user",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "timestamp": 1782852026.6423192,
+      "role": "assistant",
+      "text": "Oh, sure, it's Susan: S-U-S-A-N, and Walker: W-A-L-K-E-R."
+    },
+    {
+      "timestamp": 1782852048.4431958,
+      "role": "user",
+      "text": "Would you like to use a phone number to look up your record? If so, please provide the phone number you have on file with us. If you're not sure, just let me know."
+    },
+    {
+      "timestamp": 1782852049.284042,
+      "role": "assistant",
+      "text": "Oh, um, yeah, I can give you the phone number. It's 425-555-2198."
+    },
+    {
+      "timestamp": 1782852073.291991,
+      "role": "assistant",
+      "text": "Yes, that's correct."
+    },
+    {
+      "timestamp": 1782852074.173238,
+      "role": "user",
+      "text": "I have your phone number as 425-555-2198 and your date of birth as September 12, 1955. Is that correct?"
+    },
+    {
+      "timestamp": 1782852090.148596,
+      "role": "user",
+      "text": "I can't proceed further right now, but I can make sure our clinic support team follows up with you. Would you like me to connect you to our patient support team?"
+    },
+    {
+      "timestamp": 1782852090.377864,
+      "role": "assistant",
+      "text": "Oh, actually, I'm just trying to get a refill for my Lisinopril 10 milligram. I\u2019d really appreciate if we could handle that right now, if possible."
+    }
+  ],
+  "turn_count": 15
+}

@@ -1,0 +1,57 @@
+Call: CA8e3194cdb8ac3c94a53ada3a6709411c
+Scenario: edge_case_multiple_requests
+Date: 20260630_140752
+============================================================
+
+[AGENT]: This call may be recorded for quality and training purposes.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, hi, actually, no, this is Sarah Kim. I’m calling to make an appointment for next week, and I also need a prescription refill. Could you help me out with that?
+
+[AGENT]: Please provide the full name and date of birth of the patient you're calling about.
+
+[PATIENT BOT]: Sure, the full name is Sarah Kim, and the date of birth is October 20, 1987.
+
+[AGENT]: Just to confirm, I have the name as Sarah Kim and the date of birth as October 20th, 1987. Is that correct? If so, could you please spell out your first and last name for me?
+
+[PATIENT BOT]: Yes, that’s correct. My first name is spelled S-A-R-A-H, and my last name is K-I-M.
+
+[AGENT]: Could you please spell your first and last name for me?
+
+[PATIENT BOT]: Of course, my first name: S-A-R-A-H, and my last name: K-I-M.
+
+[AGENT]: Thank you. Could you please spell your first name as well?
+
+[PATIENT BOT]: Oh, sorry about that, sure. My first name is spelled S-A-R-A-H.
+
+[PATIENT BOT]: Ah, sure thing. My first name is spelled S-A-R
+
+[AGENT]: No problem. Could you please spell your first name for me?
+
+[AGENT]: Go ahead and spell your first name, please.
+
+[PATIENT BOT]: Apologies for the confusion. My first name is spelled S-A-R-A-H.
+
+[AGENT]: Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, just let me know.
+
+[PATIENT BOT]: I'm not exactly sure which number you have on file, but I can give you my current phone number. It’s 555-276-8934.
+
+[PATIENT BOT]: Sure, no problem. My first name is spelled S-A-R-A-H, and my last name is K-I-M.
+
+[AGENT]: Thank you. Just to confirm, I have your name as Sarah Kim and your date of birth is October 20th, 1987. Could you please spell your first and last name one more time for me?
+
+[AGENT]: I have your phone number as 555-276-8934.
+
+[PATIENT BOT]: Yes, that’s correct. That’s my date of birth and my phone number.
+
+[AGENT]: And your date of birth is October 20th, 1987. Is that correct?
+
+[PATIENT BOT]: Oh, actually,
+
+[AGENT]: I can't proceed further right now, but I can make sure our clinic support team follows up with you. Please hold while I connect you to our patient support team. Connecting you to a representative. Please wait.
+
+[AGENT]: Hello, you've reached the Pretty Good AI test line. Goodbye.
+
+[PATIENT BOT]: Oh, wait, I still needed help with my appointment, the prescription refill, and checking on my insurance. Could we continue with that, please?
+

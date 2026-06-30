@@ -1,0 +1,23 @@
+# Architecture
+
+## How It Works
+
+The bot is built around a **three-layer pipeline**: Twilio handles telephony, OpenAI's Realtime API handles real-time audio (speech-to-text and text-to-speech), and Claude drives the patient's conversational intelligence and post-call analysis.
+
+When `python bot.py --run-all` is executed, it first starts a FastAPI webhook server (in a background thread) that Twilio will call back during each call. It then iterates through all 12 test scenarios, placing one outbound Twilio call at a time to `+1-805-439-8008`. Twilio answers its own call (to the PGAI Athena agent), connects the call, and immediately fires a POST to our `/twiml/outbound` webhook. We respond with TwiML that opens a **Media Stream** — a bidirectional WebSocket — sending raw μ-law audio in both directions.
+
+Our WebSocket handler (`webhook_server.py`) simultaneously connects to OpenAI's Realtime WebSocket (`wss://api.openai.com/v1/realtime`). Audio arriving from Twilio (the agent speaking) is forwarded directly to OpenAI, which transcribes it and feeds it into the conversation context. OpenAI's response audio (the patient bot speaking) is streamed back to Twilio in real-time. The Realtime API's server-side VAD (Voice Activity Detection) handles turn-taking automatically — it detects when the agent stops speaking and triggers the patient bot's response, creating natural conversational pacing without scripted delays.
+
+The **patient brain** is implemented as a carefully crafted system prompt fed to OpenAI Realtime at session start. Each scenario defines a persona (name, DOB, insurance, reason for call) and a goal. The system prompt instructs the model to sound like a real person — using filler words, natural hesitations, and cooperative-but-realistic behavior. Controlled-substance scenarios include instructions to push back when refused, weekend scenarios explicitly instruct the bot to insist on Sunday, and the confused-patient scenario instructs the bot to give a wrong date of birth initially. This is how we stress-test the agent's edge-case handling.
+
+## Key Design Decisions
+
+**Why OpenAI Realtime instead of separate STT/TTS services?** Latency. Using separate Whisper (STT) → Claude → TTS services would add 2–4 seconds of latency per turn, making the conversation feel robotic and unnatural. The Realtime API streams audio continuously with sub-500ms end-to-end latency, which is what makes the conversations actually sound like phone calls rather than scripted benchmarks. The tradeoff is cost and a more complex WebSocket pipeline, but voice quality is the #1 evaluation criterion.
+
+**Why Claude for patient intelligence vs. letting OpenAI Realtime do everything?** In the current architecture, OpenAI Realtime handles the *voice* (audio I/O and turn-taking) while Claude handles *analysis* (post-call bug detection). For the patient brain itself, the scenario system prompt is given to OpenAI Realtime because it needs to reason in real-time during the call. Claude is used post-call because it's better at structured reasoning over long transcripts and reliably returns JSON for the bug report pipeline. This separation of concerns keeps each model doing what it's best at.
+
+**Why a FastAPI server + background thread instead of a separate process?** Simplicity. Running everything in one Python process means the webhook server shares the same `active_sessions` dict as the call manager, avoiding any need for Redis, file-based IPC, or message queues. For a testing tool that runs 12 sequential calls, this is perfectly adequate. A production system would separate these into microservices, but the challenge explicitly asks us not to over-engineer.
+
+**Why Twilio's built-in recording in addition to our own?** Belt and suspenders. Twilio's dual-channel recording captures both legs of the call cleanly at the telephony layer, even if our WebSocket handler has issues. Our WebSocket capture lets us do real-time processing and saves raw audio for offline analysis. The Twilio recordings are what get submitted as the required MP3 deliverables.
+
+**How turn-taking and call termination work:** We use OpenAI Realtime's `server_vad` mode with a 700ms silence threshold. The bot only speaks after the agent has been silent for 700ms, which prevents most interruptions while keeping the conversation moving. The bot ends the call when it detects natural closing phrases (goodbye, thank you, etc.) in recent transcript events, or after a 20-turn safety cap. Call termination is done via the Twilio REST API rather than hanging up the WebSocket, which ensures a clean call completion status.

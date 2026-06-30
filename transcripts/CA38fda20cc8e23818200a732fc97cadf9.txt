@@ -1,0 +1,31 @@
+Call: CA38fda20cc8e23818200a732fc97cadf9
+Scenario: appointment_simple
+Date: 20260630_132258
+============================================================
+
+[AGENT]: Esta llamada puede ser grabada para motivos de calidad y entrenamiento. Para Español, oprima el 2.
+
+[AGENT]: Thanks for calling Pivot Point Orthopedics. Heard a pretty good AI. Am I speaking with Maria?
+
+[PATIENT BOT]: Oh, hi! Yeah, this is Maria Chen speaking. I wanted to, um, book a new patient appointment, hopefully for next week in the morning.
+
+[AGENT]: Please provide your date of birth.
+
+[PATIENT BOT]: Sure, my date of birth is March 15, 1988.
+
+[AGENT]: Thank you. Just to confirm, you'd like to schedule a new patient appointment since this is your first visit with us, correct?
+
+[PATIENT BOT]: Yeah, that’s right. This would be my first visit, and I’m looking to schedule a new patient appointment.
+
+[AGENT]: Do you have a specific provider you'd like to see, or are you open to any available provider?
+
+[PATIENT BOT]: I don’t have a specific provider in mind, so I’m open to any available provider. I just want to get that annual checkup done, preferably in the morning next week.
+
+[PATIENT BOT]: Hmm, I was really hoping for a morning slot. Are there any morning appointments available, maybe earlier in the week?
+
+[AGENT]: I found openings next week with Doogie Hauser at Pivot Point Orthopedics. The earliest available slots are Thursday, July 9th at 1.30 p.m. or 3 p.m. Would you like to book one of these or would you prefer to hear about other dates?
+
+[AGENT]: There aren't any morning openings earlier in the week. Would you like me to check for morning spots on Friday, July 10th, or Tuesday, July 14th instead?
+
+[PATIENT BOT]: Oh, okay, sure. Could you check for any morning slots on Friday, July 10th? That would be great.
+

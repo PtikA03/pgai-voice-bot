@@ -1,0 +1,39 @@
+# PGAI Voice Bot — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core web framework for webhook server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Twilio SDK — outbound calls and Media Streams
+twilio>=9.0.0
+
+# OpenAI — Realtime API (STT + TTS during calls)
+openai>=1.35.0
+
+# Anthropic — Claude for patient brain and transcript analysis
+anthropic>=0.28.0
+
+# WebSocket client (for connecting to OpenAI Realtime)
+websockets>=12.0
+
+# Async HTTP client
+httpx>=0.27.0
+
+# HTTP requests (for downloading recordings)
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Audio processing (optional — for local audio manipulation)
+pydub>=0.25.1
+
+# Data validation
+pydantic>=2.7.0
+
+# Form parsing (required by FastAPI for Twilio webhooks)
+python-multipart>=0.0.9
+
+# Utilities
+aiohttp>=3.9.0
